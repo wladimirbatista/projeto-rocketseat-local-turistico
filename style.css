@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Open Sans", sans-serif;
+  --background-default: #f5f4f0;
+  --border-primary: #d9d9d9;
+  --text-primary: #1b1b1b;
+  --text-secondary: #333333;
+  --text-tertiary: #696969;
+  --text-headline: #e1624f;
+  --accent-blue: #0c51a7;
+  --accent-orange: #e95e10;
+  --accent-pink: #e5245e;
+  --accent-purple: #591b98;
+}
+
+body {
+  width: calc(100% - 80px);
+  padding: 88px 0px;
+  max-width: 1120px;
+  margin: 0 auto;
+  background-color: var(--background-default);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+img {
+  width: 100%;
+  border-radius: 28px;
+}
+
+.top {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.top label, .content-intro label {
+  color: var(--text-headline);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.top h1 {
+  font-size: 36px;
+}
+
+.description-content p {
+  color: var(--text-secondary);
+  margin-top: 24px;
+  font-style: italic;
+  text-align: center;
+}
+
+main {
+  border-top: 1px solid var(--border-primary);
+}
+
+.content-intro {
+  padding: 64px 0;
+}
+
+.content-intro h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+} 
+
+.content-intro p, .card-travel p, .third-card p, footer {
+  color: var(--text-secondary);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.card-travel img {
+  max-height: 350px;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.card-travel h3 {
+  display: flex;
+  font-size: 28px;
+  margin-bottom: 4px;
+  margin-left: 40px;
+}
+
+.card-travel p {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.card-travel ul li {
+  margin-left: 20px;
+  list-style-type: disc;
+  font-weight: bold;
+}
+
+.card-travel ul li {
+  color: var(--accent-blue);
+}
+
+.card-travel ul li::marker {
+  color: var(--text-primary)
+}
+
+.third-card img{
+  object-position: bottom;
+}
+
+.third-card ul li:nth-of-type(1){
+  color: var(--accent-purple);
+}
+.third-card ul li:nth-of-type(2){
+  color: var(--accent-pink);
+}
+.third-card ul li:nth-of-type(3) {
+  color: var(--accent-orange);
+}
+
+.final-description {
+  padding: 40px 0 20px;
+  text-align: center;
+  border-top: 1px solid var(--border-primary);
+  color: var(--text-secondary);
+}
+
